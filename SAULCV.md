@@ -1,112 +1,67 @@
-### **SAÚL PÉREZ | Backend Developer & Business Analyst**
+# Earvin Saúl Pérez Ramos
 
-[earhackerdem@gmail.com](mailto:earhackerdem@gmail.com) | [https://earhackerdem.github.io/](https://earhackerdem.github.io/) | +52 241 121 5390 
+**AI Engineer | Claude Code & Harness Engineering**
 
-#### **Professional Summary**
+[earhackerdem@gmail.com](mailto:earhackerdem@gmail.com) · Apizaco, Tlaxcala, México · [earhackerdem.github.io](https://earhackerdem.github.io/) · [linkedin.com/in/earhackerdem](https://www.linkedin.com/in/earhackerdem/) · [github.com/earhackerdem](https://github.com/earhackerdem)
 
-Experienced PHP Developer with 5+ years of comprehensive software development experience, specializing in Laravel, PHP technologies, and full software development lifecycle. Proven track record of delivering scalable, secure, and efficient web applications with expertise in cloud-based deployments and agile methodologies.  Proven to eliminate blockages with other areas of the business thanks to effective communication and a multidisciplinary profile. 
+## Summary
 
-#### **Education**
+I'm an AI Engineer focused on making coding agents reliable enough for real teams and real clients. My main tool is Claude Code, and my specialty is harness engineering: the context, skills, subagents, hooks and evals around the model that turn "it worked once" into a repeatable process.
 
--   **TICS Engineer** (2015 – 2020) Instituto Tecnológico de México campus Apizaco 
-    
--   **PHP Professional Path Certification** Platzi.com 
-    
+## Experience
 
-#### **Professional Experience**
+### CTO & Forward Deployed Engineer @ DIC Consultores
+_September 2026 – Present · Remote_
 
-**Software Engineer | Global Logic (July 2024 – Dec 2024)** 
+I lead AI engineering at DIC, an Odoo consultancy, and work forward deployed: from the client's problem to a working solution.
 
--   Conducting advanced Level 2 and 3 support for complex PHP MVC projects 
-    
--   Implementing code optimization and debugging strategies 
-    
--   Ensuring high-performance and scalable software solutions 
-    
+- Built an agentic harness on Claude Code for Odoo Enterprise delivery: 40+ custom skills, specialized subagents and 20+ hooks as deterministic guardrails (500+ commits, 80+ merged PRs).
+- Designed a prototype-first delivery cycle: client request → validated prototype → configured demo → tested custom modules → Odoo.sh.
+- Applied spec-driven development with OpenSpec, user stories and Gherkin acceptance criteria.
+- Put quality gates around AI-generated code: TDD, Playwright E2E, automated review and evals for the harness itself.
+- Made it portable across Claude Code, Cursor and Antigravity, on macOS and WSL.
 
-**Backend Developer & Business Analyst | BlackBull Markets (December 2022 – June 2024)** 
+### Full Stack Developer | AI Engineer @ LIDR.co
+_March 2025 – December 2026 · Remote_
 
--   Developed and maintained API REST applications using Laravel 8/9 and its ecosystem (Passport for authentication).
--   Implemented microservices architecture with Symfony framework 
-    
--   Conducted comprehensive unit and feature testing with **PHPUnit** and backend debugging 
-    
--   Reduced query execute load by optimizing the Eloquent Queries and DTOs from 8MB to 1MB 
-    
--   Contributed to deployment processes (CI/CD) using AWS services and **Bitbucket Pipelines** 
-    
--   Supported operational training and team knowledge transfer 
-    
+Mentored developers and advised engineering teams on AI-assisted software development, and led the content redesign of AI4Devs around Claude Code and harness engineering.
 
-**System Engineer Junior | Infosys (January 2022 – November 2022)** 
+- Redesigned the program's curriculum: context engineering, skills, subagents, hooks, MCP, evals and multi-repo workflows.
+- Authored live-session material for 14 modules, from spec-driven planning to adversarial code review, TDD and DevSecOps.
+- Built the Claude Code harness used to produce and maintain the program: 11 custom skills, 9 hooks, 2 subagents and automated quality gates (1,000+ commits in 3 months).
+- Designed a module on evaluating agent behavior, with repeatable evals comparing how reliably different Claude models follow project rules.
+- Taught AI-assisted workflows end to end: product definition, Gherkin acceptance criteria, Figma to code and AI-assisted PR review.
+- Companies advised: Civitatis, Deport Village, Randstad, Docline, Facephi, AddSecure.
 
--   Developed full-stack applications using Spring Boot (Backend) and Angular (Frontend) 
+### Full Stack Developer @ BlackBull Markets
+_December 2022 – February 2025 · Zapopan, Jalisco · On-site_
 
--   Utilized version control systems (Git & GitHub) for collaborative development. 
-    
--   Achieved team recognition for end-to-end project completion a week ahead of schedule 
-    
+- Mitigated a DDoS attack and protected Salesforce data integrity by identifying malicious IP ranges and implementing blocking rules via Barracuda Firewall.
+- Optimized the My Wallet microservice by diagnosing multi-threading bottlenecks and proposing BULK API implementations for trading account synchronization.
+- Refactored MySQL databases by applying normalization rules and writing migration scripts to decouple multi-purpose fields.
+- Gathered requirements for KYC processes and wrote technical user stories in Confluence and Jira.
+- Managed file records and permissions in AWS S3 to ensure client data privacy.
+- Mentored Operations staff in SQL so they could handle data updates autonomously.
+- Wrote unit and feature tests and validated complex API endpoints with Postman.
 
-**Web Developer | DIC CONSULTORES (June 2021 – December 2021)** 
+### Full Stack Developer @ Infosys
+_March 2021 – November 2022 · Remote_
 
--   Developed end-to-end business web applications using Laravel 7 
-    
--   Implemented advanced database management techniques 
-    
--   Created comprehensive HTTP layer solutions with robust routing and permission systems 
-    
--   Utilized AdminLTE, Blade Layouts, and Livewire for responsive design 
-    
--   From not operating with technologies to taking critical operations to a unified system. 
-    
+- Backend and frontend development.
+- Support for ETL and a multitenant application.
+- PostgreSQL, Git/GitHub and Microsoft Remote Desktop.
 
-**Freelance Laravel Developer | Maikai & Six Flags Project (March 2021 – June 2021)** 
+## Skills
 
--   Completed project two weeks ahead of deadline 
-    
--   Managed full application lifecycle from requirements to deployment on cPanel 
-    
--   Integrated Google Analytics for performance tracking and implemented **Redis**-based Queues for background operations 
-    
+- **AI Engineering:** Claude Code, Harness Engineering, AI Agents, Context Engineering, MCP, LLM Evals, Spec-Driven Development, Forward Deployed Engineering
+- **Development:** Python, FastAPI, TypeScript, JavaScript, PHP, Java
+- **Data & infrastructure:** PostgreSQL, MySQL, Redis, Docker, AWS, GitHub Actions
+- **Testing:** TDD, pytest, Playwright
 
-----------
+## Education
 
-#### **Technical Skills**
+Computer Software Engineering, Instituto Tecnológico de Apizaco (Tecnológico Nacional de México) (June 2015 – May 2020)
 
--   **Programming Languages & Standards**:
-    -   PHP, Java, JavaScript, TypeScript
-    -   Adherence to **PSR** standards
--   **Frameworks & Libraries**:
-    -   **PHP**: Laravel (8 & 9) with Passport, Livewire; Symfony, Yii
-    -   **Java**: Spring, Spring Boot
-    -   **JavaScript/TypeScript**: Angular
--   **Database Technologies**:
-    -   **Relational**: MySQL, PostgreSQL, SQLite (Testing)
-    -   **In-Memory**: **Redis**
-    -   **Tools**: **DBeaver**, **TablePlus**
--   **Cloud & Deployment**:
-    -   **AWS**: **S3**, **RDS**, Secrets Manager
-    -   **Platforms**: Railway, cPanel
--   **DevOps & Tools**:
-    -   **CI/CD**: **GitHub Actions**, **Bitbucket Pipelines**
-    -   **Version Control**: Git, GitHub
-    -   **Containers**: **Docker**, **Docker Compose**
-    -   **API Tools**: **Postman**
-    -   **Dependency Management**: **Composer**, **NPM**
-    -   **Development**: SSH, Cursor IDE (AI Integrated)
--   **Collaboration & Project Management**:
-    -   JIRA, **Slack**, **Microsoft Teams**
--   **Operating Systems**:
-    -   Linux, Windows, MacOS, WSL2
+## Languages
 
-#### **Certifications**
-
--   Agile Methodologies (Infosys)
--   Java (Infosys)
--   JavaScript (Infosys)
--   Bootstrap (Infosys)
-
-#### **Languages**
-
--   **English**: Professional Working Proficiency
--   **Spanish**: Native
+English (B2), Spanish (native)
