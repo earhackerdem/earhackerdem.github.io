@@ -64,4 +64,4 @@ Computer Software Engineering, Instituto Tecnológico de Apizaco (Tecnológico N
 
 ## Languages
 
-English (B2), Spanish (native)
+English (professional working proficiency), Spanish (native)
