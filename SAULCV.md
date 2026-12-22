@@ -33,13 +33,17 @@ Mentored developers and advised engineering teams on AI-assisted software develo
 - Taught AI-assisted workflows end to end: product definition, Gherkin acceptance criteria, Figma to code and AI-assisted PR review.
 - Companies advised: Civitatis, Deport Village, Randstad, Docline, Facephi, AddSecure.
 
-### Full Stack Developer @ BlackBull Markets
+### Business Analyst / Full Stack Developer @ BlackBull Markets
 _December 2022 – February 2025 · Zapopan, Jalisco · On-site_
 
+- Started in support, talking directly to the people reporting each failure and using business rules to prioritize which issues mattered most; moved to development and then to business analysis as the product knowledge grew.
+- Defined product behavior for a New Zealand–regulated broker across Operations, Marketing, Compliance and Engineering, translating what was technically possible into what regulation allowed.
+- Defined the client referral program: eligibility by country, where links could be published, URL lifetime, UTM tracking, Salesforce and back-office tracking, and when users were told during KYC that their referral was still active.
+- Defined and prototyped the KYC onboarding for new account types managing money for companies or other people: user stories, acceptance criteria, rules, required documents, approval and rejection criteria, and translations.
+- Prototyped new options in the My Wallet transfer system, including a function that defined the wallet currency, and wrote the user stories in Confluence and Jira.
 - Mitigated a DDoS attack and protected Salesforce data integrity by identifying malicious IP ranges and implementing blocking rules via Barracuda Firewall.
 - Optimized the My Wallet microservice by diagnosing multi-threading bottlenecks and proposing BULK API implementations for trading account synchronization.
 - Refactored MySQL databases by applying normalization rules and writing migration scripts to decouple multi-purpose fields.
-- Gathered requirements for KYC processes and wrote technical user stories in Confluence and Jira.
 - Managed file records and permissions in AWS S3 to ensure client data privacy.
 - Mentored Operations staff in SQL so they could handle data updates autonomously.
 - Wrote unit and feature tests and validated complex API endpoints with Postman.
