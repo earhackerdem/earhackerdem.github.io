@@ -39,7 +39,7 @@ _December 2022 – February 2025 · Zapopan, Jalisco · On-site_
 - Started in support, talking directly to the people reporting each failure and using business rules to prioritize which issues mattered most; moved to development and then to business analysis as the product knowledge grew.
 - Defined product behavior for a New Zealand–regulated broker across Operations, Marketing, Compliance and Engineering, translating what was technically possible into what regulation allowed.
 - Defined the client referral program: eligibility by country, where links could be published, URL lifetime, UTM tracking, Salesforce and back-office tracking, and when users were told during KYC that their referral was still active.
-- Defined and prototyped the KYC onboarding for the new Joint and Trust account types: user stories, acceptance criteria, rules, required documents, approval and rejection criteria, and translations.
+- Defined and prototyped the KYC onboarding for the new Joint, Trust and Corporate account types: user stories, acceptance criteria, rules, required documents, approval and rejection criteria, and translations.
 - Prototyped new options in the My Wallet transfer system, including a function that defined the wallet currency, and wrote the user stories in Confluence and Jira.
 - Mitigated a DDoS attack and protected Salesforce data integrity by identifying malicious IP ranges and implementing blocking rules via Barracuda Firewall.
 - Optimized the My Wallet microservice by diagnosing multi-threading bottlenecks and proposing BULK API implementations for trading account synchronization.
